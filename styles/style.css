@@ -1,1 +1,87 @@
 /* место для вашего кода */
+/* BEGIN: Дополнительные общие и вспомогательные стили */
+.page {
+  display: block;
+  color: var(--body-color);
+  font-family: var(--body-font-family);
+  font-size: var(--body-font-size);
+  font-weight: var(--body-font-weight);
+  font-style: var(--body-font-style);
+  line-height: var(--body-line-height);
+  background-color: var(--body-bg-color);
+  inline-size: 100%;
+  max-inline-size: var(--breakpoint-base);
+  min-block-size: 100dvb;
+}
+
+.container {
+  display: var(--container-display);
+  margin: var(--container-margin);
+  padding-inline: var(--container-padding-inline);
+  inline-size: var(--container-inline-size);
+  max-inline-size: var(--container-max-inline-size);
+}
+
+.aligned-text {
+  display: block;
+}
+
+.aligned-text_left {
+  text-align: start;
+}
+
+.aligned-text_center {
+  text-align: center;
+}
+
+.aligned-text_right {
+  text-align: end;
+}
+/* END: Дополнительные общие и вспомогательные стили */
+
+/* BEGIN: Стили заголовков сайта */
+.title {
+  margin: 0;
+  padding: 0;
+  color: var(--headings-color);
+  font-family: var(--headings-font-family);
+  font-weight: var(--headings-font-weight);
+  font-size: var(--headings-font-size);
+  line-height: var(--headings-line-height);
+  text-transform: var(--headings-text-transform);
+}
+
+.title_size_xxl {
+  font-size: var(--xxl-font-size);
+  line-height: var(--xxl-line-height);
+  letter-spacing: var(--xxl-letter-spacing);
+  color: var(--xxl-color);
+}
+
+.title_size_xl {
+  font-size: var(--xl-font-size);
+}
+
+.title_size_lg {
+  font-size: var(--lg-font-size);
+  line-height: var(--lg-line-height);
+}
+/* END: Стили заголовков сайта */
+
+/* BEGIN: Стили шапки сайта */
+.header {
+  margin: 0;
+  padding-block: var(--header-padding-block);
+  display: block;
+  inline-size: var(--header-inline-size);
+}
+
+.header__inner {
+  display: var(--header-display);
+  grid-template-columns: var(--header-template-columns);
+  margin: 0 auto;
+  padding: 0;
+  inline-size: var(--header-inline-size);
+  gap: var(--header-gap);
+}
+/* END: Стили шапки сайта */
