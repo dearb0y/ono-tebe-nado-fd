@@ -10,9 +10,10 @@
     <link rel="stylesheet" href="./styles/style.css" />
   </head>
   <body class="page">
+    <!-- BEGIN: Шапка сайта -->
     <header class="header">
       <div class="header__inner">
-        <!-- Меню сайта -->
+        <!-- BEGIN: Навигация сайта (шапка) -->
         <nav class="menu">
           <ul class="menu__list">
             <li class="menu__item menu__item_is_current"><a class="link">Главная</a></li>
@@ -20,8 +21,9 @@
             <li class="menu__item"><a href="#about" class="link">Об аукционе</a></li>
           </ul>
         </nav>
-        <!-- Логотип сайта (шапка) -->
-        <a href="" class="logo logo_theme_black"
+        <!-- END: Навигация сайта (шапка) -->
+        <!-- BEGIN: Логотип сайта (шапка) -->
+        <a class="logo logo_theme_dark"
           ><img
             class="logo__media"
             src="./images/logo-black.svg"
@@ -29,26 +31,173 @@
             width="148"
             height="105"
         /></a>
-        <!-- Адрес сайта (шапка) -->
+        <!-- END: Логотип сайта (шапка) -->
+        <!-- BEGIN: Адрес сайта (шапка) -->
         <address class="address header__address">
-          <a href="tel:+99995555555" class="link">+9 999 555 5555</a>
-          <a href="mailto:info@sobaka.ge" class="link">info@sobaka.ge</a>
-          <p>наб. Принсенграхт 263-265, Амстердам</p>
+          <a href="tel:+99995555555" class="link address__text">+9 999 555 5555</a>
+          <a href="mailto:info@sobaka.ge" class="link address__text">info@sobaka.ge</a>
+          <p class="address__text">наб. Принсенграхт 263-265, Амстердам</p>
         </address>
+        <!-- END: Адрес сайта (шапка) -->
       </div>
     </header>
+    <!-- END: Шапка сайта -->
+    <!-- BEGIN: Основной контент сайта-->
     <main class="content">
       <div class="content__inner">
+        <!-- BEGIN: Секция cover -->
         <section class="section cover page__section">
-          <div class="section__inner">
+          <div class="section__inner cover__inner has-overlay">
             <h1 class="title title_size_xxl cover__title">
               <span class="aligned-text aligned-text_left">Оно</span>
               <span class="aligned-text aligned-text_center">тебе</span>
               <span class="aligned-text aligned-text_right">надо</span>
             </h1>
           </div>
+          <div class="cover__description">
+            <p class="cover__description-text">Аукцион вещей, в которые никто не верил</p>
+            <a href="#0" class="button">Сделать ставку</a>
+          </div>
         </section>
+        <!-- END: Секция cover-->
+        <!-- Секция Lots -->
+        <section class="section lots">
+          <div class="section__inner">
+            <h2 class="title title_size_xl">Лоты</h2>
+            <ul class="lots__list">
+              <li class="lots__item">
+                <a class="lot-card-link">
+                  <article class="lot-card lot-card_type_film">
+                    <div class="lot-card__inner has-overlay">
+                      <h3 class="title title_size_lg">Фильм режиссёра, который бросил киношколу</h3>
+                      <div class="lot-card__description">
+                        Не просто бросил, а ушёл с первой лекции. Какой была бы ваша ставка, если бы
+                        вы не знали, что режиссёр — Пол Томас Андерсон?
+                      </div>
+                    </div>
+                  </article>
+                </a>
+              </li>
+              <li class="lots__item">
+                <a class="lot-card-link">
+                  <article class="lot-card lot-card_type_book">
+                    <div class="lot-card__inner has-overlay">
+                      <h3 class="title title_size_lg">
+                        Книга, где описан один скучный день из жизни рекламного агента
+                      </h3>
+                      <p class="lot-card__description">
+                        Объёмом почти в тысячу страниц. Иногда без знаков препинания и с переходами
+                        на древнеанглийский. В ней одновременно рассказывается о 16 июня 1904 года и
+                        об истории литературы, начиная с античных времён. И это всё накладывается на
+                        эпическую поэму Гомера. Сколько бы вы поставили на «Улисса» Джеймса Джойса?
+                      </p>
+                    </div>
+                  </article>
+                </a>
+              </li>
+              <li class="lots__item">
+                <a class="lot-card-link">
+                  <article class="lot-card lot-card_type_picture">
+                    <div class="lot-card__inner has-overlay">
+                      <h3 class="title title_size_lg">
+                        Картина, которую повторит даже 5-летний сын маминой подруги
+                      </h3>
+                      <p class="lot-card__description">
+                        Ну действительно, там линия, тут кружочек, а здесь и вовсе что-то похожее на
+                        инфузорию-туфельку. Никаких полей, лесов, котиков... Сколько бы вы на такое
+                        поставили, если бы не знали, что это — одна из революционных работ
+                        Кандинского?
+                      </p>
+                    </div>
+                  </article>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <!-- Секция About -->
+        <section class="section about">
+          <div class="section__inner about__inner">
+            <div class="logo logo_theme_white">
+              <img
+                src="./images/logo-white.svg"
+                alt="Логотип сайта на черном фоне"
+                width="148"
+                height="114"
+              />
+            </div>
+            <h2 class="title title_size_xl about__title">Об аукционе</h2>
+          </div>
+        </section>
+        <!-- BEGIN: Подвал сайта -->
+        <footer class="footer">
+          <div class="footer__inner">
+            <!-- BEGIN: Адрес сайта (подвал) -->
+            <address class="address">
+              <a href="tel:+99995555555" class="link address__text">+9 999 555 5555</a>
+              <a href="mailto:info@sobaka.ge" class="link address__text">info@sobaka.ge</a>
+              <p class="address__text">наб. Принсенграхт 263-265, Амстердам</p>
+            </address>
+            <!-- END: Адрес сайта (подвал) -->
+            <!-- BEGIN: Навигация сайта (подвал) -->
+            <nav class="menu footer__menu">
+              <ul class="menu__list">
+                <li class="menu__item menu__item_is_current"><a class="link">Главная</a></li>
+                <li class="menu__item"><a href="#lots" class="link">Посмотреть лоты</a></li>
+                <li class="menu__item"><a href="#about" class="link">Об аукционе</a></li>
+              </ul>
+            </nav>
+            <!-- END: Навигация сайта (подвал) -->
+            <!-- BEGIN: Социальные сети -->
+            <div class="socials">
+              <ul class="socials__list">
+                <li class="socials__item">
+                  <a href="#0" class="icon-link">
+                    <span class="icon">
+                      <img
+                        class="icon__media"
+                        src="./images/yt.svg"
+                        width="26"
+                        height="20"
+                        alt="Иконка YouTube"
+                      />
+                    </span>
+                  </a>
+                </li>
+                <li class="socials__item">
+                  <a href="#0" class="icon-link">
+                    <span class="icon">
+                      <img
+                        class="icon__media"
+                        src="./images/vk.svg"
+                        width="26"
+                        height="20"
+                        alt="Иконка VK"
+                      />
+                    </span>
+                  </a>
+                </li>
+                <li class="socials__item">
+                  <a href="#0" class="icon-link">
+                    <span class="icon">
+                      <img
+                        class="icon__media"
+                        src="./images/pinterest.svg"
+                        width="26"
+                        height="20"
+                        alt="Иконка Pinterest"
+                      />
+                    </span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <!-- END: Социальные сети -->
+          </div>
+        </footer>
+        <!-- END: Подвал сайта -->
       </div>
     </main>
+    <!-- END: Основной контент сайта-->
   </body>
 </html>

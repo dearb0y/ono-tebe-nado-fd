@@ -10,6 +10,7 @@
   /* BEGIN: Базовые переменные (палитры) цветов */
   --color-white: #fff;
   --color-black: #000;
+  --color-black-rgb: rgba(0 0 0);
   --color-primary: var(--color-black);
   --color-secondary: var(--color-white);
   --color-base: var(--color-primary);
@@ -76,17 +77,102 @@
   --lg-line-height: var(--line-height-sm);
   /* END: Переменные h3 (lg) */
 
+  /* BEGIN: Переменные шапки сайта (header) */
+  --header-display: grid;
+  --header-template-columns: 1fr min-content 1fr;
+  --header-justify-items: center;
+  --header-align-items: center;
+  --header-gap: 3.8rem;
+  --header-padding-block: 9.2rem 9.6rem;
+  --header-inline-size: 100%;
+  /* END: Переменные шапки сайта (header) */
+
+  /* BEGIN: Переменные навигации сайта (menu) */
+  --menu-display: flex;
+  --menu-justify-content: space-between;
+  --menu-align-items: center;
+  --menu-gap: 3.2rem;
+  --menu-inline-size: 100%;
+  --menu-list-style-type: circle;
+  /* END: Переменные навигации сайта (menu) */
+
+  /* BEGIN: Переменные ссылки сайта (link) */
+  --link-display: inline-flex;
+  --link-inline-size: fit-content;
+  --link-font-size: var(--font-size-base);
+  --link-line-height: var(--line-height-normal);
+  --link-text-transform: lowercase;
+  --link-text-decoration: underline;
+  --link-text-underline-offset: 4px;
+  --link-transition: opacity 0.2s ease-in;
+  /* END: Переменные ссылки сайта (link) */
+
+  /* BEGIN: Переменные логотипа сайта (logo) */
+  --logo-inline-size: 100%;
+  --logo-block-size: 100%;
+  --logo-dark-inline-size: 1.48rem;
+  --logo-dark-inline-size: 1.05rem;
+  --logo-bright-display: flex;
+  --logo-bright-justify-content: center;
+  --logo-bright-align-items: center;
+  --logo-bright-inline-size: 2.4rem;
+  --logo-bright-inline-size: 2.4rem;
+  --logo-bright-background-color: var(--color-base);
+  --logo-bright-border-radius: 50%;
+  /* END: Переменные логотипа сайта (logo) */
+
+  /* BEGIN: Переменные адреса сайта (address) */
+  --address-display: grid;
+  --address-gap: 0.1rem;
+  --address-header-max-inline-size: 2.4rem;
+  /* END: Переменные адреса сайта (address) */
+
   /* BEGIN: Переменные основного контента сайта (content) */
   --content-padding-inline: 10rem;
   /* END: Переменные основного контента сайта (content) */
 
-  /* BEGIN: Переменные шапки сайта (header) */
-  --header-display: grid;
-  --header-template-columns: 1fr min-content 1fr;
-  --header-gap: 3.6rem;
-  --header-padding-block: 9.2rem 9.6rem;
-  --header-padding-inline-size: 100%;
-  /* END: Переменные шапки сайта (header) */
+  /* BEGIN: Переменные секции сайта (section) */
+  --section-display: block;
+  --section-padding-block: 6rem;
+  --section-padding-inline: 2.4rem;
+  --section-inline-size: 100%;
+  /* END: Переменные секции сайта (section) */
+
+  /* BEGIN: Переменные секции cover */
+  --cover-display: grid;
+  --cover-template-rows: 1fr min-content;
+  --cover-justify-items: center;
+  --cover-align-items: center;
+  --cover-gap: 10.6rem;
+  --cover-padding-block: 6rem;
+  --cover-padding-inline: 2.4rem;
+  --cover-inline-size: 100%;
+  --cover-block-size: 100%;
+  --cover-min-block-size: 7.57rem;
+  --cover-background-color: #2d436a;
+  --cover-background-image: url("../images/cover.jpg");
+  --cover-background-repeat: no-repeat;
+  --cover-background-size: cover;
+  --cover-background-position: center center;
+  /* END: Переменные секции cover */
+
+  /* BEGIN: Переменные кнопки (button) */
+  --button-display: inline-flex;
+  --button-padding-block: 1.2rem;
+  --button-padding-inline: 3.2rem;
+  --button-inline-size: fit-content;
+  --button-block-size: fit-content;
+  --button-font-family: var(--font-family-base);
+  --button-font-size: 2.2rem;
+  --button-font-weight: var(--font-weight-base);
+  --button-line-height: var(--line-height-base);
+  --button-text-align: center;
+  --button-text-transform: uppercase;
+  --button-color: var(--color-secondary);
+  --button-background-color: transparent;
+  --button-border-color: currentColor;
+  --button-border: 1px solid var(--button-border-color) --button-min-block-size: 7.57rem;
+  /* END: Переменные кнопки (button) */
 }
 
 /* BEGIN: Общие и вспомогательные стили */
