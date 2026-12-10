@@ -135,7 +135,7 @@
   inline-size: var(--link-inline-size);
 }
 
-.link:is(:hover, :focus) {
+.link:is(:focus, :hover) {
   opacity: 0.5;
   transition: var(--link-transition);
 }
@@ -280,6 +280,7 @@
 }
 
 .has-overlay::before {
+  content: "";
   position: absolute;
   inset: 0;
   z-index: -1;
@@ -308,6 +309,11 @@
   cursor: pointer;
   inline-size: var(--button-inline-size);
   block-size: var(--button-block-size);
+  text-decoration: none;
+}
+
+.button:is(:hover, :focus) {
+  opacity: 0.5;
 }
 /* END: Стили кнопки (button) */
 
@@ -318,29 +324,89 @@
   padding: 0;
 }
 
-.cover__inner {
-  display: var(--cover-display);
-  grid-template-columns: var(--cover-template-columns);
-  justify-items: var(--cover-justify-items);
-  align-items: var(--cover-align-items);
-  gap: var(--cover-gap);
-  inline-size: var(--cover-inline-size);
-  block-size: var(--cover-block-size);
+.lots__title {
+  margin-inline-start: 4rem;
 }
 
-.cover__description {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+.lots__list {
+  display: var(--lots-list-display);
+  grid-template-columns: var(--lots-list-template-columns);
+  justify-items: var(--lots-list-justify-items);
+  align-items: var(--lots-list-align-items);
+  gap: var(--lots-list-gap);
+  inline-size: var(--lots-list-inline-size);
 }
 
-.cover__description-text {
-  font-size: 2.2rem;
-  line-height: var(--line-height-extra);
-  letter-spacing: 1.1em;
-  text-transform: uppercase;
+.lots__item {
+  display: block;
+  margin: 0;
+  padding: 0;
 }
-/* END: Стили секции cover */
+
+.lot-card-link {
+  display: block;
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  inline-size: 100%;
+  block-size: 100%;
+  cursor: pointer;
+}
+
+.lot-card-link:is(:focus, :hover) {
+  opacity: 0.5;
+  transition: var(--lot-card-link-transition);
+}
+
+.lot-card {
+  display: block;
+  margin: 0;
+  padding: 0;
+  color: var(--lot-card-color);
+  font-size: var(--lot-card-font-size);
+  inline-size: var(--lot-card-inline-size);
+  background-color: var(--lot-card-background-color);
+  background-image: var(--lot-card-background-image);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.lot-card_type_film {
+  background-color: var(--lot-card-film-background-color);
+  background-image: var(--lot-card-film-background-image);
+}
+
+.lot-card_type_book {
+  background-color: var(--lot-card-book-background-color);
+  background-image: var(--lot-card-book-background-image);
+}
+
+.lot-card_type_picture {
+  background-color: var(--lot-card-picture-background-color);
+  background-image: var(--lot-card-picture-background-image);
+}
+
+.lot-card__inner {
+  display: var(--lot-card-display);
+  grid-template-columns: var(--lot-card-template-columns);
+  justify-items: var(--lot-card-justify-items);
+  align-items: var(--lot-card-align-items);
+  gap: var(--lot-card-gap);
+  inline-size: var(--lot-card-inline-size);
+  block-size: var(--lot-card-block-size);
+  min-block-size: var(--lot-card-min-block-size);
+}
+
+.lot-card__description {
+  line-height: var(--line-height-sm);
+}
+
+.lots__link {
+  margin-inline-start: 4rem;
+  font-size: var(--font-size-content);
+}
+/* END: Стили секции lots */
 
 /* BEGIN: Стили секции cover */
 .cover {

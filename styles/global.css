@@ -16,12 +16,18 @@
   --color-base: var(--color-primary);
   /* ENG: Базовые переменные (палитры) цветов */
 
+  /* BEGIN: Базовые переменные плавных переходов */
+  --transition-opacity: opacity 0.2s ease-in-out;
+  /* END: Базовые переменные плавных переходов */
+
   /* BEGIN: Базовые переменные шрифтов */
   --font-family-primary: "Raleway", "Arial", sans-serif;
   --font-family-base: var(--font-family-primary);
   --font-size-root: 10px;
+  --font-size-content: 2rem;
   --font-size-base: 1.8rem;
   --font-weight-normal: 400;
+  --font-weight-medium: 500;
   --font-weight-bold: 700;
   --font-weight-base: var(--font-weight-normal);
   --font-style-base: normal;
@@ -75,6 +81,8 @@
   /* BEGIN: Переменные h3 (lg) */
   --lg-font-size: 2.2rem;
   --lg-line-height: var(--line-height-sm);
+  --lg-text-decoration: underline;
+  --lg-text-decoration-skip-ink: none;
   /* END: Переменные h3 (lg) */
 
   /* BEGIN: Переменные шапки сайта (header) */
@@ -104,7 +112,7 @@
   --link-text-transform: lowercase;
   --link-text-decoration: underline;
   --link-text-underline-offset: 4px;
-  --link-transition: opacity 0.2s ease-in;
+  --link-transition: var(--transition-opacity);
   /* END: Переменные ссылки сайта (link) */
 
   /* BEGIN: Переменные логотипа сайта (logo) */
@@ -162,17 +170,50 @@
   --button-padding-inline: 3.2rem;
   --button-inline-size: fit-content;
   --button-block-size: fit-content;
+  --button-min-block-size: 7.57rem;
   --button-font-family: var(--font-family-base);
   --button-font-size: 2.2rem;
-  --button-font-weight: var(--font-weight-base);
+  --button-font-weight: var(--font-weight-medium);
   --button-line-height: var(--line-height-base);
   --button-text-align: center;
   --button-text-transform: uppercase;
   --button-color: var(--color-secondary);
   --button-background-color: transparent;
   --button-border-color: currentColor;
-  --button-border: 1px solid var(--button-border-color) --button-min-block-size: 7.57rem;
+  --button-border: 1px solid var(--button-border-color);
+  --button-transition: var(--transition-opacity);
   /* END: Переменные кнопки (button) */
+
+  /* BEGIN: Переменные секции сайта (lots) */
+  --lots-list-display: grid;
+  --lots-list-template-columns: repeat(3, minmax(3.34rem, 1fr));
+  --lots-list-justify-items: center;
+  --lots-list-align-items: stretch;
+  --lots-list-gap: 2.5rem;
+  --lots-list-inline-size: 100%;
+  /* END: Переменные секции сайта (lots) */
+
+  /* BEGIN: Переменные карточки лота (lot-card) */
+  --lot-card-link-transition: var(--transition-opacity);
+  --lot-card-display: grid;
+  --lot-card-template-rows: auto 1fr;
+  --lot-card-justify-items: center;
+  --lot-card-align-items: stretch;
+  --lot-card-gap: 3rem;
+  --lot-card-padding-block: 4.8rem --lot-card-padding-inline: 4rem;
+  --lot-card-inline-size: 100%;
+  --lot-card-block-size: 100%;
+  --lot-card-min-block-size: 5.96rem;
+  --lot-card-font-size: var(--font-size-content);
+  --lot-card-color: var(--color-secondary);
+  --lot-card-background-color: var(--color-base);
+  --lot-card-film-background-color: #253929;
+  --lot-card-film-background-image: url("../images/card-lot-01.jpg");
+  --lot-card-book-background-color: #672129;
+  --lot-card-book-background-image: url("../images/card-lot-02.jpg");
+  --lot-card-picture-background-color: #c8880e;
+  --lot-card-picture-background-image: url("../images/card-lot-03.jpg");
+  /* END: Переменные карточки лота (lot-card) */
 }
 
 /* BEGIN: Общие и вспомогательные стили */
