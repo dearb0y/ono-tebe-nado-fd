@@ -88,21 +88,21 @@
   /* BEGIN: Переменные шапки сайта (header) */
   --header-display: grid;
   --header-template-columns: 1fr min-content 1fr;
-  --header-justify-items: center;
+  --header-justify-items: start;
   --header-align-items: center;
   --header-gap: 3.8rem;
   --header-padding-block: 9.2rem 9.6rem;
   --header-inline-size: 100%;
   /* END: Переменные шапки сайта (header) */
 
-  /* BEGIN: Переменные навигации сайта (menu) */
+  /* BEGIN: Переменные навигации сайта (menu) в шапке */
   --menu-display: flex;
   --menu-justify-content: space-between;
   --menu-align-items: center;
   --menu-gap: 3.2rem;
   --menu-inline-size: 100%;
   --menu-list-style-type: circle;
-  /* END: Переменные навигации сайта (menu) */
+  /* END: Переменные навигации сайта (menu) в шапке */
 
   /* BEGIN: Переменные ссылки сайта (link) */
   --link-display: inline-flex;
@@ -111,6 +111,7 @@
   --link-line-height: var(--line-height-normal);
   --link-text-transform: lowercase;
   --link-text-decoration: underline;
+  --link-text-decoration-skip-ink: none;
   --link-text-underline-offset: 4px;
   --link-transition: var(--transition-opacity);
   /* END: Переменные ссылки сайта (link) */
@@ -118,13 +119,15 @@
   /* BEGIN: Переменные логотипа сайта (logo) */
   --logo-inline-size: 100%;
   --logo-block-size: 100%;
-  --logo-dark-inline-size: 1.48rem;
-  --logo-dark-inline-size: 1.05rem;
+  --logo-dark-inline-size: 14.8rem;
+  --logo-dark-block-size: 10.5rem;
   --logo-bright-display: flex;
   --logo-bright-justify-content: center;
   --logo-bright-align-items: center;
-  --logo-bright-inline-size: 2.4rem;
-  --logo-bright-inline-size: 2.4rem;
+  --logo-bright-padding-block: 6.3rem;
+  --logo-bright-padding-inline: 4.5rem;
+  --logo-bright-inline-size: 24rem;
+  --logo-bright-block-size: 24rem;
   --logo-bright-background-color: var(--color-base);
   --logo-bright-border-radius: 50%;
   /* END: Переменные логотипа сайта (logo) */
@@ -132,7 +135,8 @@
   /* BEGIN: Переменные адреса сайта (address) */
   --address-display: grid;
   --address-gap: 0.1rem;
-  --address-header-max-inline-size: 2.4rem;
+  --address-header-max-inline-size: 23rem;
+  --address-header-margin-inline-end: 0.9rem;
   /* END: Переменные адреса сайта (address) */
 
   /* BEGIN: Переменные основного контента сайта (content) */
@@ -149,14 +153,14 @@
   /* BEGIN: Переменные секции cover */
   --cover-display: grid;
   --cover-template-rows: 1fr min-content;
-  --cover-justify-items: center;
-  --cover-align-items: center;
+  --cover-justify-items: stretch;
+  --cover-align-items: end;
   --cover-gap: 10.6rem;
-  --cover-padding-block: 6rem;
-  --cover-padding-inline: 2.4rem;
+  --cover-padding-block: 5rem;
+  --cover-padding-inline: 5rem;
   --cover-inline-size: 100%;
   --cover-block-size: 100%;
-  --cover-min-block-size: 7.57rem;
+  --cover-min-block-size: 75.7rem;
   --cover-background-color: #2d436a;
   --cover-background-image: url("../images/cover.jpg");
   --cover-background-repeat: no-repeat;
@@ -190,20 +194,22 @@
   --lots-list-justify-items: center;
   --lots-list-align-items: stretch;
   --lots-list-gap: 2.5rem;
+  --lots-list-margin-block-end: 3rem;
   --lots-list-inline-size: 100%;
   /* END: Переменные секции сайта (lots) */
 
   /* BEGIN: Переменные карточки лота (lot-card) */
   --lot-card-link-transition: var(--transition-opacity);
   --lot-card-display: grid;
-  --lot-card-template-rows: auto 1fr;
+  --lot-card-template-rows: min-content min-content;
   --lot-card-justify-items: center;
-  --lot-card-align-items: stretch;
+  --lot-card-align-content: space-between;
   --lot-card-gap: 3rem;
-  --lot-card-padding-block: 4.8rem --lot-card-padding-inline: 4rem;
+  --lot-card-padding-block: 4.8rem;
+  --lot-card-padding-inline: 4rem;
   --lot-card-inline-size: 100%;
   --lot-card-block-size: 100%;
-  --lot-card-min-block-size: 5.96rem;
+  --lot-card-min-block-size: 59.6rem;
   --lot-card-font-size: var(--font-size-content);
   --lot-card-color: var(--color-secondary);
   --lot-card-background-color: var(--color-base);
@@ -214,6 +220,70 @@
   --lot-card-picture-background-color: #c8880e;
   --lot-card-picture-background-image: url("../images/card-lot-03.jpg");
   /* END: Переменные карточки лота (lot-card) */
+
+  /* BEGIN: Переменные секции about */
+  --about-display: grid;
+  --about-template-columns: min-content 1fr;
+  --about-align-items: start;
+  --about-gap: 7.2rem;
+  --about-padding-block-start: 3.5rem;
+  --about-padding-inline-start: 4.7rem;
+  --about-inline-size: 100%;
+  /* END: Переменные секции about */
+
+  /* BEGIN: Переменные подвала сайта (footer) */
+  --footer-display: grid;
+  --footer-template-columns: repeat(3, minmax(0, 1fr));
+  --footer-justify-content: center;
+  --footer-align-items: start;
+  --footer-gap: 5rem;
+  --footer-padding-block: 12rem 8.2rem;
+  --footer-inline-size: 100%;
+  /* END: Переменные подвала сайта (footer) */
+
+  /* BEGIN: Переменные навигации сайта (menu) в подвале */
+  --footer-menu-flex-direction: column;
+  --footer-menu-justify-items: start;
+  --footer-menu-align-items: center;
+  --footer-menu-gap: 0;
+  --footer-menu-list-style-type: none;
+  /* END: Переменные навигации сайта (menu) в подвале */
+
+  /* BEGIN: Переменные социальных сетей (socials) */
+  --socials-display: flex;
+  --socials-justify-content: space-between;
+  --socials-align-items: center;
+  --socials-gap: 4.8rem;
+  --socials-inline-size: 100%;
+  --socials-list-style: none;
+  /* END: Переменные социальных сетей (socials) */
+
+  /* BEGIN: Переменные кнопки-иконки */
+  --icon-button-display: inline-flex;
+  --icon-button-justify-content: center;
+  --icon-button-align-items: center;
+  --icon-button-padding: 0;
+  --icon-button-inline-size: 4.8rem;
+  --icon-button-block-size: 4.8rem;
+  --icon-button-background-color: transparent;
+  --icon-button-color: var(--color-base);
+  --icon-button-background-color: transparent;
+  --icon-button-border-color: currentColor;
+  --icon-button-border-radius: 50%;
+  --icon-button-border: 1px solid var(--button-border-color);
+  --icon-button-transition: var(--transition-opacity);
+  /* END: Переменные кнопки-иконки */
+
+  /* BEGIN: Переменные иконки (icon) */
+  --icon-display: inline-flex;
+  --icon-justify-content: center;
+  --icon-align-items: center;
+  --icon-font-size-auto: 1em;
+  --icon-inline-size: fit-content;
+  --icon-block-size: fit-content;
+  --icon-color: var(--color-base);
+  --icon-fill: currentColor;
+  /* END: Переменные иконки (icon) */
 }
 
 /* BEGIN: Общие и вспомогательные стили */

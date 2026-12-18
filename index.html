@@ -12,7 +12,7 @@
   <body class="page">
     <!-- BEGIN: Шапка сайта -->
     <header class="header">
-      <div class="header__inner">
+      <div class="header__inner container">
         <!-- BEGIN: Навигация сайта (шапка) -->
         <nav class="menu">
           <ul class="menu__list">
@@ -46,32 +46,39 @@
     <main class="content">
       <div class="content__inner">
         <!-- BEGIN: Секция cover -->
-        <section class="section cover page__section">
+        <section class="section cover page__cover">
           <div class="section__inner cover__inner has-overlay">
             <h1 class="cover__title">
               <span class="title title_size_xxl aligned-text aligned-text_left">Оно</span>
-              <span class="title title_size_xxl aligned-text aligned-text_center">тебе</span>
-              <span class="title title_size_xxl aligned-text aligned-text_right">надо</span>
+              <span
+                class="title title_size_xxl aligned-text aligned-text_center cover__title-accent"
+                >тебе</span
+              >
+              <span class="title title_size_xxl aligned-text aligned-text_right cover__title-accent"
+                >надо</span
+              >
             </h1>
-          </div>
-          <div class="cover__description">
-            <p class="cover__description-text">Аукцион вещей, в которые никто не верил</p>
-            <a href="#0" class="button">Сделать ставку</a>
+            <div class="cover__description">
+              <p class="cover__description-text">Аукцион вещей, в которые никто не верил</p>
+              <a href="#0" class="button">Сделать ставку</a>
+            </div>
           </div>
         </section>
         <!-- END: Секция cover-->
         <!-- BEGIN: Секция lots -->
-        <section class="section lots">
+        <section class="section lots page__lots">
           <div class="section__inner">
-            <h2 class="title title_size_xl section__title">Лоты</h2>
+            <h2 class="title title_size_xl lots__title section__title">Лоты</h2>
             <ul class="lots__list">
               <li class="lots__item">
                 <a class="lot-card-link">
                   <!-- BEGIN: Карточка лота 1 -->
                   <article class="lot-card lot-card_type_film">
                     <div class="lot-card__inner has-overlay">
-                      <h3 class="title title_size_lg">Фильм режиссёра, который бросил киношколу</h3>
-                      <div class="lot-card__description">
+                      <h3 class="title title_size_lg lot-card__title">
+                        Фильм режиссёра, который бросил киношколу
+                      </h3>
+                      <div class="text-content">
                         Не просто бросил, а ушёл с первой лекции. Какой была бы ваша ставка, если бы
                         вы не знали, что режиссёр — Пол Томас Андерсон?
                       </div>
@@ -85,10 +92,10 @@
                   <!-- BEGIN: Карточка лота 2 -->
                   <article class="lot-card lot-card_type_book">
                     <div class="lot-card__inner has-overlay">
-                      <h3 class="title title_size_lg">
+                      <h3 class="title title_size_lg lot-card__title">
                         Книга, где описан один скучный день из жизни рекламного агента
                       </h3>
-                      <p class="lot-card__description">
+                      <p class="text-content">
                         Объёмом почти в тысячу страниц. Иногда без знаков препинания и с переходами
                         на древнеанглийский. В ней одновременно рассказывается о 16 июня 1904 года и
                         об истории литературы, начиная с античных времён. И это всё накладывается на
@@ -104,10 +111,10 @@
                   <!-- BEGIN: Карточка лота 3 -->
                   <article class="lot-card lot-card_type_picture">
                     <div class="lot-card__inner has-overlay">
-                      <h3 class="title title_size_lg">
+                      <h3 class="title title_size_lg lot-card__title">
                         Картина, которую повторит даже 5-летний сын маминой подруги
                       </h3>
-                      <p class="lot-card__description">
+                      <p class="text-content">
                         Ну действительно, там линия, тут кружочек, а здесь и вовсе что-то похожее на
                         инфузорию-туфельку. Никаких полей, лесов, котиков... Сколько бы вы на такое
                         поставили, если бы не знали, что это — одна из революционных работ
@@ -119,25 +126,47 @@
                 </a>
               </li>
             </ul>
+            <a href="#0" class="link lots__link">посмотреть больше</a>
           </div>
         </section>
-        <!-- Секция About -->
+        <!-- END: Секция lots -->
+        <!-- BEGIN: Секция about -->
         <section class="section about">
-          <div class="section__inner about__inner">
-            <div class="logo logo_theme_white">
-              <img
-                src="./images/logo-white.svg"
-                alt="Логотип сайта на черном фоне"
-                width="148"
-                height="114"
-              />
+          <div class="section__inner">
+            <div class="about__inner">
+              <!-- BEGIN: Логотип сайта (about) -->
+              <div class="logo logo_theme_bright">
+                <img
+                  class="logo__media"
+                  src="./images/logo-white.svg"
+                  alt="Логотип сайта на черном фоне"
+                  width="148"
+                  height="114"
+                />
+              </div>
+              <!-- END: Логотип сайта (about) -->
+              <article class="about__content text-content">
+                <h2 class="title title_size_xl about__title section__title">Об аукционе</h2>
+                <p>
+                  Здесь вы не встретите очередное пафосное собрание невероятно дорогого
+                  антиквариата. Наши лоты вообще не должны были попасть ни на один аукцион. Потому
+                  что кому нужен дневник девочки-подростка или картина, которую может нарисовать
+                  даже ребёнок? Кому нужны все эти странные вещи, созданные любителями?
+                </p>
+                <p>
+                  Слишком сложные или, наоборот, слишком простые. Опережающие своё время. В пух и
+                  прах растерзанные критиками. Непринятые и непонятые. Когда-то они казались просто
+                  неудачными. Но, несмотря на критику, кажущуюся простоту или сложность, сейчас без
+                  этих лотов невозможно представить современную культуру. Когда в эти вещи не верил
+                  никто, продолжали верить их создатели. И сейчас эти лоты стали культовыми.
+                </p>
+              </article>
             </div>
-            <h2 class="title title_size_xl about__title">Об аукционе</h2>
           </div>
         </section>
-        <!-- BEGIN: Подвал сайта -->
+        <!-- BEGIN: Подвал сайта (footer) -->
         <footer class="footer">
-          <div class="footer__inner">
+          <div class="footer__inner container">
             <!-- BEGIN: Адрес сайта (подвал) -->
             <address class="address">
               <a href="tel:+99995555555" class="link address__text">+9 999 555 5555</a>
@@ -145,7 +174,7 @@
               <p class="address__text">наб. Принсенграхт 263-265, Амстердам</p>
             </address>
             <!-- END: Адрес сайта (подвал) -->
-            <!-- BEGIN: Навигация сайта (подвал) -->
+            <!-- BEGIN: Навигация сайта (menu) в подвале -->
             <nav class="menu footer__menu">
               <ul class="menu__list">
                 <li class="menu__item menu__item_is_current"><a class="link">Главная</a></li>
@@ -153,16 +182,16 @@
                 <li class="menu__item"><a href="#about" class="link">Об аукционе</a></li>
               </ul>
             </nav>
-            <!-- END: Навигация сайта (подвал) -->
+            <!-- END: Навигация сайта (menu) в подвале -->
             <!-- BEGIN: Социальные сети -->
-            <div class="socials">
+            <div class="socials footer__socials">
               <ul class="socials__list">
                 <li class="socials__item">
-                  <a href="#0" class="icon-link">
+                  <a href="#0" class="icon-button">
                     <span class="icon">
                       <img
                         class="icon__media"
-                        src="./images/yt.svg"
+                        src="./images/youtube.svg"
                         width="26"
                         height="20"
                         alt="Иконка YouTube"
@@ -171,26 +200,26 @@
                   </a>
                 </li>
                 <li class="socials__item">
-                  <a href="#0" class="icon-link">
+                  <a href="#0" class="icon-button">
                     <span class="icon">
                       <img
                         class="icon__media"
                         src="./images/vk.svg"
-                        width="26"
-                        height="20"
+                        width="29"
+                        height="18"
                         alt="Иконка VK"
                       />
                     </span>
                   </a>
                 </li>
                 <li class="socials__item">
-                  <a href="#0" class="icon-link">
+                  <a href="#0" class="icon-button">
                     <span class="icon">
                       <img
                         class="icon__media"
                         src="./images/pinterest.svg"
-                        width="26"
-                        height="20"
+                        width="17"
+                        height="22"
                         alt="Иконка Pinterest"
                       />
                     </span>
