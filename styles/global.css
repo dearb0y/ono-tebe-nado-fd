@@ -299,7 +299,7 @@ html {
 }
 
 body {
-  font-family: "Raleway", "Arial", sans-serif;
+  font-family: "Raleway";
   inline-size: var(--breakpoint-base);
   margin: 0 auto;
 }

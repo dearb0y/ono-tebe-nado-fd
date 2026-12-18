@@ -3,7 +3,6 @@
 .page {
   display: block;
   color: var(--body-color);
-  //font-family: var(--body-font-family);
   font-weight: var(--body-font-weight);
   font-size: var(--body-font-size);
   font-style: var(--body-font-style);
@@ -44,7 +43,6 @@
   margin: 0;
   padding: 0;
   color: var(--headings-color);
-  font-family: var(--headings-font-family);
   font-weight: var(--headings-font-weight);
   font-size: var(--headings-font-size);
   line-height: var(--headings-line-height);
@@ -316,7 +314,6 @@
   border: var(--button-border);
   padding: var(--button-padding-block) var(--button-padding-inline);
   color: var(--button-color);
-  font-family: var(--button-font-family);
   font-weight: var(--button-font-weight);
   font-size: var(--button-font-size);
   line-height: var(--button-line-height);
