@@ -1,5 +1,6 @@
 /* место для вашего кода */
 /* BEGIN: Дополнительные общие и вспомогательные стили */
+body,
 .page {
   display: block;
   color: var(--body-color);
@@ -335,7 +336,6 @@
 /* BEGIN: Стили текстового контента (text-content) */
 .text-content {
   color: inherit;
-  font-family: inherit;
   font-size: var(--font-size-content);
   line-height: var(--line-height-sm);
 }
