@@ -1,5 +1,5 @@
-/* место для вашего кода */
-/* BEGIN: Дополнительные общие и вспомогательные стили */
+/* BEGIN: Основные стили */
+
 body,
 .page {
   display: block;
@@ -504,22 +504,17 @@ body,
 /* END: Стили навигации шапки сайта (menu) в подвале */
 
 /* BEGIN: Стили социальных сетей */
-.socials {
-  display: block;
-  margin: 0;
-  padding: 0;
-}
-
-.socials__list {
+.socials-list {
   display: var(--socials-display);
   justify-content: var(--socials-justify-content);
   align-items: var(--socials-align-items);
   gap: var(--socials-gap);
-  margin: 0 auto;
+  margin: 0;
+  padding: 0;
   list-style: var(--socials-list-style);
 }
 
-.socials__item {
+.socials-list__item {
   margin: 0;
   padding: 0;
 }
@@ -577,7 +572,9 @@ body,
   margin-block-end: 12rem;
 }
 
-.footer__socials {
+.footer__socials-list {
   justify-self: end;
 }
 /* END: Миксовые стили */
+
+/* END: Основные стили */
